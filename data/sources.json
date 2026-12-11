@@ -5,79 +5,92 @@
       "Name": "BTA3062",
       "Repo": "Syrkres/BTA3062",
       "Commit": "be14e7ab3db0af2ed0110f31faa8488e938f8b3b",
-      "Kind": "pack"
+      "Kind": "pack",
+      "Bytes": 12439633
     },
     {
       "Name": "JK_Variants",
       "Repo": "BattletechModders/JK_Variants",
       "Commit": "658946418218a0a9c172b7f15ca812cb249796b3",
-      "Kind": "pack"
+      "Kind": "pack",
+      "Bytes": 7494953
     },
     {
       "Name": "RogueTech",
       "Repo": "BattletechModders/RogueTech",
       "Commit": "9f6d23773bba2754f2b94402961cc307982e0f7a",
-      "Kind": "pack"
+      "Kind": "pack",
+      "Bytes": 2789675661
     },
     {
       "Name": "CAB-3025",
       "Repo": "BattletechModders/CAB-3025",
       "Commit": "fc293cf7ccf54f04306654322de77f79f2f5733b",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 2340392822
     },
     {
       "Name": "Community-Asset-Bundle-Clan-GoldenCentury",
       "Repo": "BattletechModders/Community-Asset-Bundle-Clan-GoldenCentury",
       "Commit": "50fd5a35b106a9a03cc80ac9b148a8f73074effc",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 1893849734
     },
     {
       "Name": "Community-Asset-Bundle-Clan-Mech",
       "Repo": "BattletechModders/Community-Asset-Bundle-Clan-Mech",
       "Commit": "ef1f2f95b041f730b5e4deef0dec71560c5bdd9f",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 2953605710
     },
     {
       "Name": "Community-Asset-Bundle-Clan-Modern",
       "Repo": "BattletechModders/Community-Asset-Bundle-Clan-Modern",
       "Commit": "85414abfeb282d42ce655c0850ace2236144c60c",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 1581170362
     },
     {
       "Name": "Community-Asset-Bundle-IS-CivilWar",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-CivilWar",
       "Commit": "8292543ab79c5d689d0b75bbdcd9ac4e57d7fadb",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 1250719054
     },
     {
       "Name": "Community-Asset-Bundle-IS-ClanInvasion",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-ClanInvasion",
       "Commit": "6d9065ab51a09a9fac377476c0c7147c1af86262",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 1338706656
     },
     {
       "Name": "Community-Asset-Bundle-IS-Customs",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-Customs",
       "Commit": "3abd0ffe30829e40b2c24178ef7381d806f614f4",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 3139560780
     },
     {
       "Name": "Community-Asset-Bundle-IS-DarkAge",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-DarkAge",
       "Commit": "cd455da0893b8ebfce3d6abc42a572274add0d6f",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 495640114
     },
     {
       "Name": "Community-Asset-Bundle-IS-Mech",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-Mech",
       "Commit": "154f9dfc08dd870e3bf591b2ce66f232cc983ace",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 6309431189
     },
     {
       "Name": "Community-Asset-Bundle-IS-StarLeague",
       "Repo": "BattletechModders/Community-Asset-Bundle-IS-StarLeague",
       "Commit": "9248c745d3ad239ea45a3b828899d91d4af08714",
-      "Kind": "models"
+      "Kind": "models",
+      "Bytes": 1521832028
     }
   ]
 }
