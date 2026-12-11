@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BattleMechs: every Mech (Inner Sphere and Clan) MechImport puts into imported\ on the player's PC. Built by Mods.BattletechUCU.Shared's
+       build\Mod.targets (Shared's src\Common compiled in) and Mods.BattletechUCU.Mechs' build\Mechs.targets (the Mechs code). Build and install: build.ps1. Needs Shared and Mechs beside this folder (build.ps1
+       clones them if missing). -->
+  <PropertyGroup>
+    <ModName>Mods.BattletechUCU.BattleMechs</ModName>
+    <SharedParts></SharedParts>
+    <OldModFolders></OldModFolders><!-- ISMechs/ClanMechs hold the player's imports: MechImport removes them when it writes BattleMechs -->
+    <SharedRepo Condition="'$(SharedRepo)' == ''">$(MSBuildProjectDirectory)\..\Mods.BattletechUCU.Shared</SharedRepo>
+    <MechsRepo Condition="'$(MechsRepo)' == ''">$(MSBuildProjectDirectory)\..\Mods.BattletechUCU.Mechs</MechsRepo>
+  </PropertyGroup>
+  <Import Project="$(SharedRepo)\build\Mod.targets" />
+  <Import Project="$(MechsRepo)\build\Mechs.targets" />
+</Project>

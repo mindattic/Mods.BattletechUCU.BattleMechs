@@ -1,0 +1,21 @@
+{
+  "Name": "Mods.BattletechUCU.BattleMechs",
+  "Enabled": true,
+  "Version": "2.4.5-5B",
+  "Description": "BattleMechs for BATTLETECH UCU: the Inner Sphere and Clan Mechs of the big mod packs (RogueTech, BTA, JK_Variants and more) as random enemies, salvage and store stock, converted to the plain game. Names end in (IS) or (Clan); descriptions name the model's era (Civil War, Golden Century, ...). Ships no Mechs: MechImport (Mods.BattletechUCU.Mechs) imports them on your PC from your own downloads. Works alone or with any other BattletechUCU mod.",
+  "Author": "mindattic",
+  "Website": "https://github.com/mindattic/Mods.BattletechUCU.BattleMechs",
+  "DLL": "Mods.BattletechUCU.BattleMechs.dll",
+  "DLLEntryPoint": "Mods.BattletechUCU.BattleMechs.Main.Init",
+  "DependsOn": [],
+  "Manifest": [
+    { "Type": "MovementCapabilitiesDef", "Path": "imported/movement", "AddToDB": true },
+    { "Type": "HardpointDataDef", "Path": "imported/hardpoints" },
+    { "Type": "Sprite", "Path": "imported/sprites" },
+    { "Type": "ChassisDef", "Path": "imported/chassis", "AddToDB": true },
+    { "Type": "MechDef", "Path": "imported/mech", "AddToDB": true },
+    { "Type": "ItemCollectionDef", "Path": "imported/stores" },
+    { "Type": "ItemCollectionDef", "Path": "imported/stores-append", "ShouldAppendText": true }
+  ],
+  "Settings": {}
+}
