@@ -9,7 +9,7 @@ This mod ships no Mechs. They are built on your PC from the packs' own GitHub pa
 - Its description starts with the era or collection of its model, the year it was first built and the pack it came from: "Unofficial (BattleMechs, Civil War, 3062): imported from RogueTech." The years are MegaMek's (MegaMek Data, CC BY-NC-SA 4.0, shipped as `data/years.txt`); a variant MegaMek doesn't list gets its chassis' first year. Eras: Base Game, 3025, Star League, Civil War, Clan Invasion, Dark Age, Golden Century, Modern Clan, Custom Designs, Inner Sphere Collection, Clan Collection.
 
 ## Install
-1. Unzip `dist/BattleMechs.2.4.5-5B.zip` into `BATTLETECH-UCU\Mods\`, or run `build.ps1` (needs Mods.BattletechUCU.Shared and .Mechs beside it; it clones them).
+1. Unzip `dist/BattleMechs.2.4.6-5B.zip` into `BATTLETECH-UCU\Mods\`, or run `build.ps1` (needs Mods.BattletechUCU.Shared and .Mechs beside it; it clones them).
 2. Start the game. With no Mechs imported yet, the main menu offers **BATTLEMECHS SETUP**: DOWNLOAD fetches the 3 Mech packs and 10 Mech model folders (about 24 GB, from GitHub) into `BATTLETECH-UCU\BattleMechs Downloads`, converts the Mechs and asks to RESTART NOW. A panel at the top of the screen shows the progress; STOP and the next start carry on where it stopped, and broken downloads resume. You need about 50 GB free while it runs.
 3. Or, by hand: download the packs and the Community Asset Bundle repos yourself and run MechImport: see the [Mechs README](https://github.com/mindattic/Mods.BattletechUCU.Mechs#use).
 

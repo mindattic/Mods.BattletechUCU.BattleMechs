@@ -1,7 +1,7 @@
 {
   "Name": "Mods.BattletechUCU.BattleMechs",
   "Enabled": true,
-  "Version": "2.4.5-5B",
+  "Version": "2.4.6-5B",
   "Description": "BattleMechs for BATTLETECH UCU: the Inner Sphere and Clan Mechs of the big mod packs (RogueTech, BTA, JK_Variants and more) as random enemies, salvage and store stock, converted to the plain game. Names end in (IS) or (Clan); descriptions name the model's era (Civil War, Golden Century, ...). Ships no Mechs: MechImport (Mods.BattletechUCU.Mechs) imports them on your PC from your own downloads. Works alone or with any other BattletechUCU mod.",
   "Author": "mindattic",
   "Website": "https://github.com/mindattic/Mods.BattletechUCU.BattleMechs",
