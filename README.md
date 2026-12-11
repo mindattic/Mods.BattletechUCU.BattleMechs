@@ -6,7 +6,7 @@ This mod ships no Mechs. They are built on your PC from the packs' own GitHub pa
 
 ## The tell
 - Every imported Mech's name ends in **(IS)** or **(Clan)**.
-- Its description starts with the era or collection of its model, the year it was first built and the pack it came from: "Unofficial (BattleMechs, Civil War, 3062): imported from RogueTech." The years are MegaMek's (MegaMek Data, CC BY-NC-SA 4.0, shipped as `data/years.txt`); a variant MegaMek doesn't list gets its chassis' first year. Eras: Base Game, 3025, Star League, Civil War, Clan Invasion, Dark Age, Golden Century, Modern Clan, Custom Designs, Inner Sphere Collection, Clan Collection.
+- Its description starts with its BattleTech era, the year it was first built and the pack it came from: "Unofficial (BattleMechs, Civil War, 3062): imported from RogueTech." The years are MegaMek's (MegaMek Data, CC BY-NC-SA 4.0, shipped as `data/years.txt`); a variant MegaMek doesn't list gets its chassis' first year, and a Mech with no year at all gets a best guess marked with ~ from the era of its model collection ("Star League, ~2750"; "Jihad, ~3070" when the collection has none). Eras (BattleTech's official ones): Age of War, Star League (2571), Early Succession Wars (2781), Late Succession Wars (2901), Clan Invasion (3050), Civil War (3062), Jihad (3068), Early Republic (3081), Late Republic (3101), Dark Age (3131), ilClan (3151).
 
 ## Install
 1. Unzip `dist/Mods.BattletechUCU.BattleMechs.2.4.6-5B.zip` into `BATTLETECH-UCU\Mods\`, or run `build.ps1` (needs Mods.BattletechUCU.Shared and .Mechs beside it; it clones them). Updating by hand: move `imported\` from the older `Mods.BattletechUCU.BattleMechs...` folder into the new one, then delete the older folder (`build.ps1` does both).
